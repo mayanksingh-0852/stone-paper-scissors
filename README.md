@@ -58,9 +58,4 @@ Add reset button
 Add sound effects or animations
 
 Mobile UI improvements
-
-👨‍💻 Author
-
-Mayank Singh
-Frontend Developer
 ⭐ If you like this project, don’t forget to star the repository!
